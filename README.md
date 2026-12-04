@@ -5,7 +5,7 @@
 </p>
 
 A terminal-based **"digital rain"** effect inspired by *The Matrix*, written in pure Python with `curses`. Zero third-party dependencies.
-
+ 
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Platform](https://img.shields.io/badge/platform-linux%20%7C%20macOS%20%7C%20windows%20terminal-lightgrey)
